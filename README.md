@@ -17,27 +17,27 @@ As a **Graduate Teaching Assistant**, I mentor students in **Software Developmen
 
 ---
 
-### 🎓 Professional Impact
+### 🔍 Engineering Focus
 
-- **Systems Engineering:** Developing and optimizing features within high-traffic, multi-language environments.
-- **Architectural Research:** Conducting technical Spikes and prototyping to drive informed design decisions.
-- **Academic Mentorship:** Leading lab sessions and providing technical guidance to undergraduate students.
-
----
-
-### 📊 Engineering Stats
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=mresidovic1&show_icons=true&theme=tokyonight&count_private=true&hide_border=true" alt="GitHub Stats" />
-  <br/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=mresidovic1&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
-</p>
+- **System Design:** Working on long-standing, high-traffic ecosystems with a focus on reliability.
+- **Technical Research:** Conducting "Spikes" and architectural prototyping for new system components.
+- **Academic Mentorship:** Facilitating lab sessions and evaluating complex software projects at the University level.
+- **Modern Mobile:** Native Android development and architecture.
 
 ---
 
-### 📫 Reach Out
+### 🎯 Current Interests
 
-[LinkedIn](https://www.linkedin.com/in/mahir-re%C5%A1idovi%C4%87-503070316/) | [Email](mailto:residovic.mahir@gmail.com)
+- 🏗️ **Distributed Systems Architecture**
+- 📊 **Data Engineering & AI Pipelines**
+- 🎓 **Software Engineering Education & Mentorship**
+
+---
+
+### 📫 Connect with me
+
+[<img src="https://img.shields.io/badge/linkedin-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white" />](https://www.linkedin.com/in/mahir-re%C5%A1idovi%C4%87-503070316/)
+[<img src="https://img.shields.io/badge/gmail-%23D14836.svg?style=for-the-badge&logo=gmail&logoColor=white" />](mailto:residovic.mahir@gmail.com)
 
 _"Focusing on the engineering behind the code."_
 
